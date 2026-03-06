@@ -85,7 +85,7 @@ const TrustedCompanies = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-16 gap-y-12 max-w-6xl mx-auto">
             {assistantFeatures.map((feature, index) => (
               <div key={index} className="flex items-start space-x-6">
-                <div className="flex-shrink-0 pt-1"> {/* pt-1 to align icon with text */}
+                <div className="shrink-0 pt-1"> {/* pt-1 to align icon with text */}
                   <img src={feature.icon} alt="Feature Icon" className="h-18 w-18" />
                 </div>
                 <div>

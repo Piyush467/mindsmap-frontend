@@ -42,7 +42,7 @@ export default app;
 // Initialize Firebase
 // const app = initializeApp(firebaseConfig);
 // const analytics = getAnalytics(app);
-// 4:45 PM
+// 4:45PM
 // rules_version = '2';
 // service cloud.firestore {
 //   match /databases/{database}/documents {
@@ -62,11 +62,11 @@ export default app;
 // keep
 
 // shivanshi gupta
-// 4:50 PM
+// 4:50PM
 // duyiyyux5
 
 // shivanshi gupta
-// 4:52 PM
+// 4:52PM
 // Vxc5AaWO4ZW8q4vjGekuhfPzUF0
 // 629648428324566
 
